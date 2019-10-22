@@ -32,7 +32,7 @@ Load a model into the VSGAN Device instance
 
 ### VSGAN.run(clip=clip, chunk=[bool])
 This function takes the provided clip and runs every frame to [VSGAN.Execute()](#vsgan.execute) as frames are being processed.
-*  `chunk` if your system is running out of memory, try enable chunking as it will split the image into smaller sub-images and render them one by one, then finally merging them back together. Trading memory requirements for speed and accuracy. WARNING: Since the images will be processed separately, result may have issues on the edges of the chunks, [example](uploads/50530b1762224db1c44580f2e38f64af/full.png) [zoomed](uploads/0a1cf1a687f4ae57bb8fb78c4d62633e/zoom.png)
+*  `chunk` if your system is running out of memory, try enable chunking as it will split the image into smaller sub-images and render them one by one, then finally merging them back together. Trading memory requirements for speed and accuracy. WARNING: Since the images will be processed separately, result may have issues on the edges of the chunks [example](https://imgbox.com/g/Hht5NqKB0i)
 
 ### _internal_ VSGAN.execute(n=[int], clip=clip]
 (to be used internally by the script only)
