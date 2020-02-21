@@ -1,6 +1,18 @@
 # 1. Installation
-It's as simple as `pip3 install vsgan`! very simple!
-If you don't want to install from PyPI packaging, feel free to download the repo, and `pip install .` from inside the repo, this will not allow update checking however.
+## a. PIP via PyPI (recommended)
+Run `pip3 install vsgan` in terminal/cmd
+## b. Local package installation via Git
+*no auto-updates with this method*
+```
+git clone https://github.com/rlaPHOENiX/VSGAN.git
+cd vsgan
+pip install .
+```
+## c. Local package installation via Master zip
+*no auto-updates with this method*
+1. Download [https://github.com/rlaPHOENiX/VSGAN/archive/master.zip](https://github.com/rlaPHOENiX/VSGAN/archive/master.zip)
+2. Extract it
+3. From within the extracted folder, run `pip install .` in terminal/cmd
 
 # 2. Dependencies
 Follow the instructions [here](Installation-Dependencies) to have a smooth time! :)
