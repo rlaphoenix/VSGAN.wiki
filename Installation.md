@@ -35,7 +35,7 @@ This is automatically installed during Installation Step 1a (PIP via PyPI). If y
 Mvsfunc is typically installed by default. In the case it isn't, on Windows you can do `vsrepo install mvsfunc` from within `bin` folder inside VapourSynth's installation directory. On Linux it is usually installed from your distro's package manager.
 
 #### CUDA
-*(optional) this isn't required but using CUDA will speed VSGAN up tremendously*
+*(optional) this isn't required but using CUDA will speed VSGAN up tremendously*  
 There are far too many ways to install CUDA, many different ways on many different operating systems. Please [search (DuckDuckGo)](https://is.gd/Z4NpYy) how to do it, thank you!
 
 # Done
