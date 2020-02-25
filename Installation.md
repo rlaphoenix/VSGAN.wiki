@@ -6,14 +6,14 @@ Run `pip3 install vsgan` in terminal/cmd
 ```
 pip install git+https://github.com/rlaPHOENiX/VSGAN@STABLE
 ```
-## b. Local package installation via Git
+## c. Local package installation via Git
 *no auto-updates with this method*
 ```
 git clone https://github.com/rlaPHOENiX/VSGAN.git
 cd vsgan
 pip install .
 ```
-## c. Local package installation via Master zip
+## d. Local package installation via Master zip
 *no auto-updates with this method*
 1. Download [https://github.com/rlaPHOENiX/VSGAN/archive/master.zip](https://github.com/rlaPHOENiX/VSGAN/archive/master.zip)
 2. Extract it
