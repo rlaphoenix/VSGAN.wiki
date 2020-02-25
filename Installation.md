@@ -1,6 +1,11 @@
 # 1. Installation
 ## a. PIP via PyPI (recommended)
 Run `pip3 install vsgan` in terminal/cmd
+## b. PIP via Git and GitHub
+*no auto-updates with this method*
+```
+pip install git+https://github.com/rlaPHOENiX/VSGAN@STABLE
+```
 ## b. Local package installation via Git
 *no auto-updates with this method*
 ```
