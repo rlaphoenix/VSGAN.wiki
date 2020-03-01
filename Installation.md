@@ -1,25 +1,6 @@
-# 1. Installation
-## a. PIP via PyPI (recommended)
-Run `pip3 install vsgan` in terminal/cmd
-## b. PIP via Git and GitHub
-*no auto-updates with this method*
-```
-pip install git+https://github.com/rlaPHOENiX/VSGAN@STABLE
-```
-## c. Local package installation via Git
-*no auto-updates with this method*
-```
-git clone https://github.com/rlaPHOENiX/VSGAN.git
-cd vsgan
-pip install .
-```
-## d. Local package installation via Master zip
-*no auto-updates with this method*
-1. Download [https://github.com/rlaPHOENiX/VSGAN/archive/master.zip](https://github.com/rlaPHOENiX/VSGAN/archive/master.zip)
-2. Extract it
-3. From within the extracted folder, run `pip install .` in terminal/cmd
+# 1. Dependencies
+*Dependencies must be installed before installing VSGAN*
 
-# 2. Dependencies
 - [PyTorch](#pytorch)
 - [Numpy](#numpy)
 - [mvsfunc](#mvsfunc)
@@ -42,6 +23,29 @@ Mvsfunc is typically installed by default. In the case it isn't, on Windows you 
 #### CUDA
 *(optional) this isn't required but using CUDA will speed VSGAN up tremendously*  
 There are far too many ways to install CUDA, many different ways on many different operating systems. Please [search (DuckDuckGo)](https://is.gd/Z4NpYy) how to do it, thank you!
+
+# 2. Installation
+*If you get an installation error, make sure ALL dependencies are installed prior to installing VSGAN*
+
+## a. PIP via PyPI (recommended)
+Run `pip3 install vsgan` in terminal/cmd
+## b. PIP via Git and GitHub
+*no auto-updates with this method*
+```
+pip install git+https://github.com/rlaPHOENiX/VSGAN@STABLE
+```
+## c. Local package installation via Git
+*no auto-updates with this method*
+```
+git clone https://github.com/rlaPHOENiX/VSGAN.git
+cd vsgan
+pip install .
+```
+## d. Local package installation via Master zip
+*no auto-updates with this method*
+1. Download [https://github.com/rlaPHOENiX/VSGAN/archive/master.zip](https://github.com/rlaPHOENiX/VSGAN/archive/master.zip)
+2. Extract it
+3. From within the extracted folder, run `pip install .` in terminal/cmd
 
 # Done
 As long as you have all dependencies installed, follow [Usage](Usage) and you should be running in no-time!
