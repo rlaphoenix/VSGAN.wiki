@@ -9,8 +9,7 @@ vsgan_device = VSGAN("cuda")
 # you can run load_model() at any point to change model on the same vsgan_device instance
 vsgan_device.load_model(
     model=r"C:\User\PRAGMA\Documents\Models\PSNR_x4_DB.pth",
-    scale=4,
-    old_arch=False
+    scale=4
 )
 # use the device (with its loaded model) on a clip
 clip = vsgan_device.run(clip=clip, chunk=True)
