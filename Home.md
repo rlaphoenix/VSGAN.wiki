@@ -1,1 +1,1 @@
---
+Check out the [README](https://github.com/rlaPHOENiX/VSGAN/blob/master/README.md) for Installation Instructions, Usage, Definitions, and more.
